@@ -37,12 +37,29 @@
 
 <br />
 
+<!-- TRYHACKME & LEETCODE PROFILE CARDS -->
+<p align="center">
+  <a href="https://tryhackme.com/p/itold1lie">
+    <img alt="TryHackMe — @itold1lie" src="./assets/card-tryhackme-dark.svg" width="414" />
+  </a>&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/rXG4Wj7Na1/">
+    <img alt="LeetCode — rXG4Wj7Na1" src="./assets/card-leetcode-dark.svg" width="414" />
+  </a>
+</p>
+
+<br />
+
+<!-- SIGNAL GRAPH CARD -->
+<img alt="Signal Graph — Languages and Tools Connected to @itold1lie" src="./assets/network-graph-dark.svg" width="846" />
+
+<br />
+
 <!-- PATCH 02 // CONTRIBUTION ACTIVITY -->
 <img alt="PATCH 02 // CONTRIBUTION ACTIVITY" src="./assets/sec-activity-dark.svg" width="846" />
 
 <br />
 
-<!-- SPACE SHOOTER CARD -->
-<img alt="Space Shooter — Contribution Activity Card for @itold1lie" src="./assets/space-shooter-dark.svg" width="846" />
+<!-- A TREE OF COMMITS -->
+<img alt="A Tree of Commits — Illustrative Seasonal Canopy for @itold1lie" src="./assets/commit-tree-dark.svg" width="846" />
 
 </div>
