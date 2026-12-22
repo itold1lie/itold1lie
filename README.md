@@ -38,14 +38,12 @@
 <br />
 
 <!-- TRYHACKME & LEETCODE PROFILE CARDS -->
-<p align="center">
-  <a href="https://tryhackme.com/p/itold1lie">
-    <img alt="TryHackMe — @itold1lie" src="./assets/card-tryhackme-dark.svg" width="414" />
-  </a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/rXG4Wj7Na1/">
-    <img alt="LeetCode — rXG4Wj7Na1" src="./assets/card-leetcode-dark.svg" width="414" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" align="center"><a href="https://tryhackme.com/p/itold1lie"><img alt="TryHackMe — @itold1lie" src="./assets/card-tryhackme-dark.svg" width="416" /></a></td>
+    <td width="50%" align="center"><a href="https://leetcode.com/u/rXG4Wj7Na1/"><img alt="LeetCode — rXG4Wj7Na1" src="./assets/card-leetcode-dark.svg" width="416" /></a></td>
+  </tr>
+</table>
 
 <br />
 
