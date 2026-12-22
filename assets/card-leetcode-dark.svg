@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="156" viewBox="0 0 423 156" role="img" aria-label="LeetCode — rXG4Wj7Na1">
+  <title>LeetCode — rXG4Wj7Na1</title>
+  <defs>
+    <clipPath id="lc-icon-clip">
+      <circle cx="360" cy="88" r="23"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(7,0)">
+  <rect x="0.5" y="0.5" width="415" height="155" rx="12" fill="#181A1F" stroke="#2A2E37" stroke-width="1.1"/>
+
+  <circle cx="22" cy="22" r="3.6" fill="#C86437"/>
+  <text x="33" y="25.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9.8" font-weight="800" letter-spacing="0.7" fill="#F3F2EE">LAB-02 <tspan fill="#7D818C">·</tspan> LEETCODE</text>
+  <text x="394" y="25.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9" font-weight="600" letter-spacing="0.5" fill="#7D818C">ALGORITHMS</text>
+  <line x1="16" y1="40.5" x2="400" y2="40.5" stroke="#23262E" stroke-width="1"/>
+
+  <text x="22" y="81" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F3F2EE">LeetCode</text>
+  <text x="22" y="103" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10.8" fill="#B5B8C0">leetcode.com/u/rXG4Wj7Na1</text>
+
+  <g aria-hidden="true">
+    <circle cx="360" cy="88" r="27" fill="#121316" stroke="#2D313B" stroke-width="1"/>
+    <circle cx="360" cy="88" r="24.5" fill="none" stroke="#C86437" stroke-width="1.6" stroke-opacity="0.85"/>
+    <g clip-path="url(#lc-icon-clip)">
+      <circle cx="360" cy="88" r="23" fill="#BA633D"/>
+      <path d="M358.0,77.0h6.0v2.0h-6.0zM356.0,79.0h8.0v2.0h-8.0zM354.0,81.0h6.0v2.0h-6.0zM362.0,81.0h4.0v2.0h-4.0zM352.0,83.0h6.0v2.0h-6.0zM364.0,83.0h4.0v2.0h-4.0zM350.0,85.0h6.0v2.0h-6.0zM348.0,87.0h6.0v2.0h-6.0zM358.0,87.0h12.0v2.0h-12.0zM348.0,89.0h6.0v2.0h-6.0zM358.0,89.0h12.0v2.0h-12.0zM350.0,91.0h6.0v2.0h-6.0zM352.0,93.0h6.0v2.0h-6.0zM364.0,93.0h4.0v2.0h-4.0zM354.0,95.0h12.0v2.0h-12.0zM356.0,97.0h8.0v2.0h-8.0z" fill="#0B0E14" shape-rendering="crispEdges"/>
+    </g>
+  </g>
+
+  <line x1="16" y1="122.5" x2="400" y2="122.5" stroke="#23262E" stroke-width="1"/>
+  <text x="22" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9.6" font-weight="500" fill="#7D818C">rXG4Wj7Na1</text>
+  <text x="394" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9.2" font-weight="700" letter-spacing="0.4" fill="#C86A42">OPEN PROFILE ↗</text>
+  </g>
+</svg>
